@@ -1,0 +1,1094 @@
+{
+  "fileType" : "bg2e::scene",
+  "mainCamera" : "72710efe-42d7-43b3-b5d9-ad730af4b437",
+  "mainPlayer" : "2caf6631-bba0-4f49-a031-41d66342838a",
+  "scene" : [
+    {
+      "children" : [
+        {
+          "children" : [],
+          "components" : [
+            {
+              "center" : [
+                0.8699973,
+                1.4521178,
+                0.56570554
+              ],
+              "displacementSpeed" : 0.1,
+              "distance" : 8.407496,
+              "enabled" : true,
+              "maxDistance" : 100,
+              "maxPitch" : 85,
+              "maxX" : 221.2,
+              "maxY" : 219.9,
+              "maxZ" : 220.6,
+              "minDistance" : 0,
+              "minFocus" : 2,
+              "minPitch" : -85,
+              "minX" : -279.1,
+              "minY" : -210.1,
+              "minZ" : -209.3,
+              "mouseSmoothingTime" : 0.05,
+              "movementSpeedScale" : 1,
+              "panButtonsButtons" : {
+                "left" : false,
+                "middle" : false,
+                "right" : true
+              },
+              "priority" : 0,
+              "rotateButtons" : {
+                "left" : true,
+                "middle" : false,
+                "right" : false
+              },
+              "rotation" : [
+                26.951372,
+                -55.14739
+              ],
+              "rotationSpeed" : 0.2,
+              "type" : "OrbitCameraController",
+              "wheelSpeed" : 0.4,
+              "zoomButtons" : {
+                "left" : false,
+                "middle" : true,
+                "right" : false
+              }
+            },
+            {
+              "cameraData" : {
+                "projection" : {
+                  "far" : 100,
+                  "fov" : 60,
+                  "near" : 0.1,
+                  "type" : "PerspectiveProjection"
+                }
+              },
+              "priority" : 0,
+              "type" : "Camera"
+            },
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                0.57146734,
+                0,
+                0.8206248,
+                0,
+                0.37193516,
+                0.8913915,
+                -0.2590085,
+                0,
+                -0.731498,
+                0.4532341,
+                0.50940114,
+                0,
+                -5.2800694,
+                5.262682,
+                4.8484936,
+                1
+              ],
+              "type" : "Transform"
+            }
+          ],
+          "enabled" : true,
+          "id" : "72710efe-42d7-43b3-b5d9-ad730af4b437",
+          "name" : "Camera",
+          "steady" : false,
+          "type" : "Node"
+        },
+        {
+          "children" : [],
+          "components" : [
+            {
+              "groundColor" : [
+                0.04,
+                0.035,
+                0.025,
+                1
+              ],
+              "priority" : 0,
+              "skyHorizonColor" : [
+                0.55,
+                0.65,
+                0.8,
+                1
+              ],
+              "skyZenithColor" : [
+                0.06,
+                0.22,
+                0.6,
+                1
+              ],
+              "skyboxBlur" : 0,
+              "skyboxVisible" : true,
+              "type" : "Environment"
+            },
+            {
+              "lightData" : {
+                "affectsReflections" : true,
+                "castShadows" : true,
+                "color" : [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "intensity" : 1,
+                "shadowSamples" : 8,
+                "solarDistanceMillionKm" : 149.6,
+                "solarSize" : 1,
+                "sourceSize" : 0.5,
+                "spotAngle" : 22,
+                "spotCutoff" : 14,
+                "type" : "kTypeSun"
+              },
+              "priority" : 0,
+              "type" : "LightSource"
+            },
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                0.70710677,
+                0,
+                -0.70710677,
+                0,
+                0.49999997,
+                0.70710677,
+                0.49999997,
+                0,
+                0.49999997,
+                -0.70710677,
+                0.49999997,
+                0,
+                0,
+                5,
+                0,
+                1
+              ],
+              "type" : "Transform"
+            }
+          ],
+          "enabled" : true,
+          "id" : "79385772-2652-44a7-9b4a-d6fc7e5aee33",
+          "name" : "Env and Light",
+          "steady" : false,
+          "type" : "Node"
+        },
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        -8.742278e-07,
+                        0,
+                        20,
+                        0,
+                        0,
+                        2.9999998,
+                        0,
+                        0,
+                        -0.5,
+                        0,
+                        -2.1855694e-08,
+                        0,
+                        9.7,
+                        1.7,
+                        2.3705331e-07,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "cc103807d690e2e-0.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "32be845c-3c41-4d82-b703-9a71c5a4bcd8",
+                  "name" : "Cube",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        20,
+                        0,
+                        0,
+                        0,
+                        0,
+                        3,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.5,
+                        0,
+                        0,
+                        1.7,
+                        9.7,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "cc103807d690e2e-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "8937edc3-a169-4e8b-9846-72c4b39a32c9",
+                  "name" : "Cube copy",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        20,
+                        0,
+                        0,
+                        0,
+                        0,
+                        3,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.5,
+                        0,
+                        0,
+                        1.7,
+                        -9.8,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "cc103807d690e2e-2.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "4a59b023-f1f4-40d5-8956-411a77d30b00",
+                  "name" : "Cube copy copy",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        -8.742278e-07,
+                        0,
+                        20,
+                        0,
+                        0,
+                        2.9999998,
+                        0,
+                        0,
+                        -0.5,
+                        0,
+                        -2.1855694e-08,
+                        0,
+                        -9.7,
+                        1.7,
+                        -6.109476e-07,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "cc103807d690e2e-3.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "65e8018e-b1da-4c6e-b51e-cd1dd9b8ebea",
+                  "name" : "Cube copy",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "friction" : 0.5,
+                  "height" : 2,
+                  "kind" : "Box",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "restitution" : 0,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    20,
+                    0.5,
+                    20
+                  ],
+                  "type" : "Collider"
+                },
+                {
+                  "path" : "5a3517bcd7448479-0.bg2",
+                  "priority" : 0,
+                  "resourceName" : "Cube",
+                  "type" : "Drawable"
+                },
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "f7d63d3a-c7dc-42f5-82fa-b3ca3d5ac0ef",
+              "name" : "Floor",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "cameraData" : {
+                        "projection" : {
+                          "far" : 100,
+                          "fov" : 60,
+                          "near" : 0.1,
+                          "type" : "PerspectiveProjection"
+                        }
+                      },
+                      "priority" : 0,
+                      "type" : "Camera"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        1.6,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "6ad5a253-4c21-498d-9927-8852e9cc7d7e",
+                  "name" : "Camera",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "friction" : 0.5,
+                  "height" : 1.8,
+                  "kind" : "Capsule",
+                  "offset" : [
+                    0,
+                    0.9,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.3,
+                  "restitution" : 0,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    1,
+                    1,
+                    1
+                  ],
+                  "type" : "Collider"
+                },
+                {
+                  "jumpSpeed" : 5,
+                  "maxSlopeDegrees" : 45,
+                  "priority" : 0,
+                  "stepHeight" : 0.3,
+                  "triggerMask" : "ffffffff",
+                  "type" : "CharacterController"
+                },
+                {
+                  "jumpKey" : "Space",
+                  "pitchLimit" : 85,
+                  "priority" : 0,
+                  "sensitivity" : 0.12,
+                  "speed" : 3,
+                  "type" : "FirstPersonController"
+                },
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0.26680356,
+                    3,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "2caf6631-bba0-4f49-a031-41d66342838a",
+              "name" : "Player",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "allowSleep" : true,
+                      "angularDamping" : 0.05,
+                      "angularVelocity" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "density" : 1000,
+                      "friction" : 0.5,
+                      "linearDamping" : 0.05,
+                      "linearVelocity" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "mass" : 1,
+                      "mode" : "Dynamic",
+                      "motionQuality" : "Discrete",
+                      "priority" : 0,
+                      "restitution" : 0.229,
+                      "triggerMask" : "ffffffff",
+                      "type" : "RigidBody",
+                      "useDensity" : false
+                    },
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Box",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.5,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    },
+                    {
+                      "path" : "5a3517bcd7448479-1.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        0.9831814,
+                        0.18263148,
+                        2.120795e-09,
+                        0,
+                        -0.1764262,
+                        0.94977576,
+                        -0.25845656,
+                        0,
+                        -0.047202304,
+                        0.25410968,
+                        0.9660229,
+                        0,
+                        0.7698617,
+                        2,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "ea25fa93-fc81-451b-b28b-523e4b47e822",
+                  "name" : "Cube",
+                  "steady" : false,
+                  "type" : "Node"
+                },
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "allowSleep" : true,
+                      "angularDamping" : 0.05,
+                      "angularVelocity" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "density" : 1000,
+                      "friction" : 0.5,
+                      "linearDamping" : 0.05,
+                      "linearVelocity" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "mass" : 1,
+                      "mode" : "Dynamic",
+                      "motionQuality" : "Discrete",
+                      "priority" : 0,
+                      "restitution" : 0.493,
+                      "triggerMask" : "ffffffff",
+                      "type" : "RigidBody",
+                      "useDensity" : false
+                    },
+                    {
+                      "friction" : 0.5,
+                      "height" : 2,
+                      "kind" : "Sphere",
+                      "offset" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "priority" : 0,
+                      "radius" : 0.31,
+                      "restitution" : 0,
+                      "rotation" : [
+                        0,
+                        0,
+                        0
+                      ],
+                      "size" : [
+                        1,
+                        1,
+                        1
+                      ],
+                      "type" : "Collider"
+                    },
+                    {
+                      "path" : "5a3517bcd7448479-2.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Sphere",
+                      "type" : "Drawable"
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1.5,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1.5,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1.5,
+                        0,
+                        -1.4542042,
+                        1.9474292,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "a880566f-a5d3-4357-920f-dd0100595959",
+                  "name" : "Sphere",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0.1,
+                    0,
+                    1
+                  ],
+                  "type" : "Transform"
+                }
+              ],
+              "enabled" : true,
+              "id" : "929f4ea9-c157-4c7a-9541-abe9f26697b0",
+              "name" : "Shapes",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0.1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        -0.59999996,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    },
+                    {
+                      "path" : "870a44233bcaa9b5-0.bg2",
+                      "priority" : 0,
+                      "resourceName" : "Cube",
+                      "type" : "Drawable"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "c63d480e-67b5-4695-a345-2a1d673487aa",
+                  "name" : "Cube",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    -3.2,
+                    0.90000004,
+                    0,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "active" : true,
+                  "intensity" : 30,
+                  "priority" : 0,
+                  "target" : "73ecf948-b349-4b00-9d5c-95b28defb623",
+                  "type" : "LightTrigger"
+                },
+                {
+                  "height" : 2,
+                  "kind" : "Box",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    2,
+                    2,
+                    2
+                  ],
+                  "triggerMask" : "ffffffff",
+                  "type" : "Trigger"
+                }
+              ],
+              "enabled" : true,
+              "id" : "d4347904-859c-4b43-87a8-61ee087c7475",
+              "name" : "Light Trigger",
+              "steady" : false,
+              "type" : "Node"
+            }
+          ],
+          "components" : [
+            {
+              "gravity" : [
+                0,
+                -9.8,
+                0
+              ],
+              "priority" : 0,
+              "suspensionDistance" : 0,
+              "type" : "PhysicsDomain",
+              "updateFrequency" : 60
+            },
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "type" : "Transform"
+            }
+          ],
+          "enabled" : true,
+          "id" : "6a3de7f4-dcbf-47db-b6cd-fb4150c1a3c9",
+          "name" : "Physics Domain",
+          "steady" : false,
+          "type" : "Node"
+        },
+        {
+          "children" : [],
+          "components" : [
+            {
+              "amplitude" : 0.3,
+              "angularSpeed" : 45,
+              "axis" : 1,
+              "frequency" : 0.5,
+              "preview" : false,
+              "priority" : 0,
+              "type" : "AxisRotateComponent"
+            },
+            {
+              "path" : "95d93db235ea4848-0.bg2",
+              "priority" : 0,
+              "resourceName" : "Cube",
+              "type" : "Drawable"
+            },
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                0.17135265,
+                0,
+                -0.9852097,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0.9852097,
+                0,
+                0.17135265,
+                0,
+                0,
+                2.775333,
+                -2.4,
+                1
+              ],
+              "type" : "Transform"
+            }
+          ],
+          "enabled" : true,
+          "id" : "1651d0a2-67f0-46f0-8df6-ce0a7d8883e5",
+          "name" : "Logo",
+          "steady" : false,
+          "type" : "Node"
+        },
+        {
+          "children" : [],
+          "components" : [
+            {
+              "priority" : 0,
+              "transformMatrix" : [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                -3.3,
+                1.9,
+                -2,
+                1
+              ],
+              "type" : "Transform"
+            },
+            {
+              "lightData" : {
+                "affectsReflections" : true,
+                "castShadows" : true,
+                "color" : [
+                  1,
+                  0,
+                  0.25316477,
+                  1
+                ],
+                "intensity" : 30,
+                "shadowSamples" : 8,
+                "solarDistanceMillionKm" : 149.6,
+                "solarSize" : 1,
+                "sourceSize" : 0.11,
+                "spotAngle" : 22,
+                "spotCutoff" : 14,
+                "type" : "kTypePoint"
+              },
+              "priority" : 0,
+              "type" : "LightSource"
+            }
+          ],
+          "enabled" : true,
+          "id" : "73ecf948-b349-4b00-9d5c-95b28defb623",
+          "name" : "Light",
+          "steady" : false,
+          "type" : "Node"
+        }
+      ],
+      "components" : [
+        {
+          "priority" : 0,
+          "transformMatrix" : [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "type" : "Transform"
+        }
+      ],
+      "enabled" : true,
+      "id" : "2e51d586-04af-4a7e-ad32-fff092f281e2",
+      "name" : "Scene",
+      "steady" : false,
+      "type" : "Node"
+    }
+  ],
+  "version" : {
+    "major" : 1,
+    "minor" : 1,
+    "rev" : 0
+  }
+}
