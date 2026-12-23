@@ -10,12 +10,12 @@
           "components" : [
             {
               "center" : [
-                0.8699973,
-                1.4521178,
-                0.56570554
+                -0.625551,
+                -0.68499565,
+                -3.7200217
               ],
               "displacementSpeed" : 0.1,
-              "distance" : 8.407496,
+              "distance" : 14.207496,
               "enabled" : true,
               "maxDistance" : 100,
               "maxPitch" : 85,
@@ -42,8 +42,8 @@
                 "right" : false
               },
               "rotation" : [
-                26.951372,
-                -55.14739
+                24.951372,
+                -18.647398
               ],
               "rotationSpeed" : 0.2,
               "type" : "OrbitCameraController",
@@ -69,21 +69,21 @@
             {
               "priority" : 0,
               "transformMatrix" : [
-                0.57146734,
+                0.9475042,
                 0,
-                0.8206248,
+                0.31974325,
                 0,
-                0.37193516,
-                0.8913915,
-                -0.2590085,
+                0.13488334,
+                0.90666616,
+                -0.39970362,
                 0,
-                -0.731498,
-                0.4532341,
-                0.50940114,
+                -0.2899004,
+                0.42184892,
+                0.85907,
                 0,
-                -5.2800694,
-                5.262682,
-                4.8484936,
+                -4.7443094,
+                5.308421,
+                8.485212,
                 1
               ],
               "type" : "Transform"
@@ -715,7 +715,7 @@
                       "mode" : "Dynamic",
                       "motionQuality" : "Discrete",
                       "priority" : 0,
-                      "restitution" : 0.493,
+                      "restitution" : 0.04,
                       "triggerMask" : "ffffffff",
                       "type" : "RigidBody",
                       "useDensity" : false
@@ -908,6 +908,321 @@
               "enabled" : true,
               "id" : "d4347904-859c-4b43-87a8-61ee087c7475",
               "name" : "Light Trigger",
+              "steady" : false,
+              "type" : "Node"
+            },
+            {
+              "children" : [],
+              "components" : [
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    0.9238795,
+                    -4.146006e-09,
+                    -0.38268346,
+                    0,
+                    -0.30774772,
+                    0.59438103,
+                    -0.74296874,
+                    0,
+                    0.22745982,
+                    0.80418354,
+                    0.54913646,
+                    0,
+                    -0.70000005,
+                    3,
+                    -4.163954,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "height" : 1,
+                  "invertFaces" : false,
+                  "primitive" : "cylinder",
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "rayTracingEnabled" : true,
+                  "slices" : 32,
+                  "submeshes" : [
+                    {
+                      "group" : "",
+                      "material" : {
+                        "albedo" : [
+                          0.0490662,
+                          0.43433383,
+                          0.8945148,
+                          1
+                        ],
+                        "alphaCutoff" : 0,
+                        "class" : "PBRMaterial",
+                        "doubleSided" : false,
+                        "fresnelTint" : [
+                          1,
+                          1,
+                          1,
+                          1
+                        ],
+                        "groupName" : "",
+                        "indirectTextureMode" : "ao",
+                        "isSolid" : true,
+                        "isTransparent" : false,
+                        "isUnlit" : false,
+                        "lightEmission" : 0,
+                        "lightEmissionChannel" : 0,
+                        "lightEmissionInvert" : false,
+                        "lightEmissionScale" : [
+                          1,
+                          1
+                        ],
+                        "lightEmissionUV" : 0,
+                        "metalness" : 0,
+                        "metalnessInvert" : false,
+                        "name" : "",
+                        "refractionFactor" : 0.017,
+                        "roughness" : 0.9,
+                        "roughnessInvert" : false,
+                        "sheenColor" : [
+                          1,
+                          1,
+                          1,
+                          1
+                        ],
+                        "sheenIntensity" : 0,
+                        "type" : "pbr",
+                        "visible" : true
+                      },
+                      "name" : "top",
+                      "transform" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "visible" : true
+                    },
+                    {
+                      "group" : "",
+                      "material" : {
+                        "albedo" : [
+                          0.0490662,
+                          0.43433383,
+                          0.8945148,
+                          1
+                        ],
+                        "alphaCutoff" : 0,
+                        "class" : "PBRMaterial",
+                        "doubleSided" : false,
+                        "fresnelTint" : [
+                          1,
+                          1,
+                          1,
+                          1
+                        ],
+                        "groupName" : "",
+                        "indirectTextureMode" : "ao",
+                        "isSolid" : true,
+                        "isTransparent" : false,
+                        "isUnlit" : false,
+                        "lightEmission" : 0,
+                        "lightEmissionChannel" : 0,
+                        "lightEmissionInvert" : false,
+                        "lightEmissionScale" : [
+                          1,
+                          1
+                        ],
+                        "lightEmissionUV" : 0,
+                        "metalness" : 0,
+                        "metalnessInvert" : false,
+                        "name" : "",
+                        "refractionFactor" : 0.017,
+                        "roughness" : 0.9,
+                        "roughnessInvert" : false,
+                        "sheenColor" : [
+                          1,
+                          1,
+                          1,
+                          1
+                        ],
+                        "sheenIntensity" : 0,
+                        "type" : "pbr",
+                        "visible" : true
+                      },
+                      "name" : "bottom",
+                      "transform" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "visible" : true
+                    },
+                    {
+                      "group" : "",
+                      "material" : {
+                        "albedo" : [
+                          0.0490662,
+                          0.43433383,
+                          0.8945148,
+                          1
+                        ],
+                        "alphaCutoff" : 0,
+                        "class" : "PBRMaterial",
+                        "doubleSided" : false,
+                        "fresnelTint" : [
+                          1,
+                          1,
+                          1,
+                          1
+                        ],
+                        "groupName" : "",
+                        "indirectTextureMode" : "ao",
+                        "isSolid" : true,
+                        "isTransparent" : false,
+                        "isUnlit" : false,
+                        "lightEmission" : 0,
+                        "lightEmissionChannel" : 0,
+                        "lightEmissionInvert" : false,
+                        "lightEmissionScale" : [
+                          1,
+                          1
+                        ],
+                        "lightEmissionUV" : 0,
+                        "metalness" : 0,
+                        "metalnessInvert" : false,
+                        "name" : "",
+                        "refractionFactor" : 0.017,
+                        "roughness" : 0.9,
+                        "roughnessInvert" : false,
+                        "sheenColor" : [
+                          1,
+                          1,
+                          1,
+                          1
+                        ],
+                        "sheenIntensity" : 0,
+                        "type" : "pbr",
+                        "visible" : true
+                      },
+                      "name" : "body",
+                      "transform" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "visible" : true
+                    }
+                  ],
+                  "transform" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1
+                  ],
+                  "type" : "PrimitiveDrawable"
+                },
+                {
+                  "friction" : 0.5,
+                  "height" : 1,
+                  "kind" : "Cylinder",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "restitution" : 0,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    1,
+                    1,
+                    1
+                  ],
+                  "type" : "Collider"
+                },
+                {
+                  "allowSleep" : true,
+                  "angularDamping" : 0.05,
+                  "angularVelocity" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "density" : 1000,
+                  "friction" : 0.5,
+                  "linearDamping" : 0.05,
+                  "linearVelocity" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "mass" : 1,
+                  "mode" : "Dynamic",
+                  "motionQuality" : "Discrete",
+                  "priority" : 0,
+                  "restitution" : 0.309,
+                  "triggerMask" : "ffffffff",
+                  "type" : "RigidBody",
+                  "useDensity" : false
+                }
+              ],
+              "enabled" : true,
+              "id" : "d4f72cef-a697-4527-b63f-6ab25d26eff2",
+              "name" : "Procedural Primitive",
               "steady" : false,
               "type" : "Node"
             }
