@@ -10,12 +10,12 @@
           "components" : [
             {
               "center" : [
-                -0.625551,
-                -0.68499565,
-                -3.7200217
+                -3.417093,
+                2.3404841,
+                0.58686465
               ],
               "displacementSpeed" : 0.1,
-              "distance" : 14.207496,
+              "distance" : 6.6226897,
               "enabled" : true,
               "maxDistance" : 100,
               "maxPitch" : 85,
@@ -42,8 +42,8 @@
                 "right" : false
               },
               "rotation" : [
-                24.951372,
-                -18.647398
+                31.499996,
+                -83.499985
               ],
               "rotationSpeed" : 0.2,
               "type" : "OrbitCameraController",
@@ -69,21 +69,21 @@
             {
               "priority" : 0,
               "transformMatrix" : [
-                0.9475042,
+                0.11320348,
                 0,
-                0.31974325,
+                0.9935718,
                 0,
-                0.13488334,
-                0.90666616,
-                -0.39970362,
+                0.51913977,
+                0.8526402,
+                -0.059148647,
                 0,
-                -0.2899004,
-                0.42184892,
-                0.85907,
+                -0.84715927,
+                0.5224985,
+                0.09652184,
                 0,
-                -4.7443094,
-                5.308421,
-                8.485212,
+                -9.027566,
+                5.8008294,
+                1.2260988,
                 1
               ],
               "type" : "Transform"
@@ -1225,6 +1225,539 @@
               "name" : "Procedural Primitive",
               "steady" : false,
               "type" : "Node"
+            },
+            {
+              "children" : [
+                {
+                  "children" : [],
+                  "components" : [
+                    {
+                      "depth" : 1,
+                      "height" : 0.1,
+                      "invertFaces" : false,
+                      "primitive" : "cube",
+                      "priority" : 0,
+                      "rayTracingEnabled" : true,
+                      "submeshes" : [
+                        {
+                          "group" : "",
+                          "material" : {
+                            "albedo" : [
+                              0.11814344,
+                              0.27442196,
+                              1,
+                              1
+                            ],
+                            "alphaCutoff" : 0,
+                            "class" : "PBRMaterial",
+                            "doubleSided" : false,
+                            "fresnelTint" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "groupName" : "",
+                            "indirectTextureMode" : "ao",
+                            "isSolid" : true,
+                            "isTransparent" : false,
+                            "isUnlit" : false,
+                            "lightEmission" : 0,
+                            "lightEmissionChannel" : 0,
+                            "lightEmissionInvert" : false,
+                            "lightEmissionScale" : [
+                              1,
+                              1
+                            ],
+                            "lightEmissionUV" : 0,
+                            "metalness" : 0,
+                            "metalnessInvert" : false,
+                            "name" : "",
+                            "refractionFactor" : 0.017,
+                            "roughness" : 0.9,
+                            "roughnessInvert" : false,
+                            "sheenColor" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "sheenIntensity" : 0,
+                            "type" : "pbr",
+                            "visible" : true
+                          },
+                          "name" : "front",
+                          "transform" : [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                          ],
+                          "visible" : true
+                        },
+                        {
+                          "group" : "",
+                          "material" : {
+                            "albedo" : [
+                              0.11814344,
+                              0.27442196,
+                              1,
+                              1
+                            ],
+                            "alphaCutoff" : 0,
+                            "class" : "PBRMaterial",
+                            "doubleSided" : false,
+                            "fresnelTint" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "groupName" : "",
+                            "indirectTextureMode" : "ao",
+                            "isSolid" : true,
+                            "isTransparent" : false,
+                            "isUnlit" : false,
+                            "lightEmission" : 0,
+                            "lightEmissionChannel" : 0,
+                            "lightEmissionInvert" : false,
+                            "lightEmissionScale" : [
+                              1,
+                              1
+                            ],
+                            "lightEmissionUV" : 0,
+                            "metalness" : 0,
+                            "metalnessInvert" : false,
+                            "name" : "",
+                            "refractionFactor" : 0.017,
+                            "roughness" : 0.9,
+                            "roughnessInvert" : false,
+                            "sheenColor" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "sheenIntensity" : 0,
+                            "type" : "pbr",
+                            "visible" : true
+                          },
+                          "name" : "back",
+                          "transform" : [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                          ],
+                          "visible" : true
+                        },
+                        {
+                          "group" : "",
+                          "material" : {
+                            "albedo" : [
+                              0.11814344,
+                              0.27442196,
+                              1,
+                              1
+                            ],
+                            "alphaCutoff" : 0,
+                            "class" : "PBRMaterial",
+                            "doubleSided" : false,
+                            "fresnelTint" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "groupName" : "",
+                            "indirectTextureMode" : "ao",
+                            "isSolid" : true,
+                            "isTransparent" : false,
+                            "isUnlit" : false,
+                            "lightEmission" : 0,
+                            "lightEmissionChannel" : 0,
+                            "lightEmissionInvert" : false,
+                            "lightEmissionScale" : [
+                              1,
+                              1
+                            ],
+                            "lightEmissionUV" : 0,
+                            "metalness" : 0,
+                            "metalnessInvert" : false,
+                            "name" : "",
+                            "refractionFactor" : 0.017,
+                            "roughness" : 0.9,
+                            "roughnessInvert" : false,
+                            "sheenColor" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "sheenIntensity" : 0,
+                            "type" : "pbr",
+                            "visible" : true
+                          },
+                          "name" : "right",
+                          "transform" : [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                          ],
+                          "visible" : true
+                        },
+                        {
+                          "group" : "",
+                          "material" : {
+                            "albedo" : [
+                              0.11814344,
+                              0.27442196,
+                              1,
+                              1
+                            ],
+                            "alphaCutoff" : 0,
+                            "class" : "PBRMaterial",
+                            "doubleSided" : false,
+                            "fresnelTint" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "groupName" : "",
+                            "indirectTextureMode" : "ao",
+                            "isSolid" : true,
+                            "isTransparent" : false,
+                            "isUnlit" : false,
+                            "lightEmission" : 0,
+                            "lightEmissionChannel" : 0,
+                            "lightEmissionInvert" : false,
+                            "lightEmissionScale" : [
+                              1,
+                              1
+                            ],
+                            "lightEmissionUV" : 0,
+                            "metalness" : 0,
+                            "metalnessInvert" : false,
+                            "name" : "",
+                            "refractionFactor" : 0.017,
+                            "roughness" : 0.9,
+                            "roughnessInvert" : false,
+                            "sheenColor" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "sheenIntensity" : 0,
+                            "type" : "pbr",
+                            "visible" : true
+                          },
+                          "name" : "left",
+                          "transform" : [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                          ],
+                          "visible" : true
+                        },
+                        {
+                          "group" : "",
+                          "material" : {
+                            "albedo" : [
+                              0.11814344,
+                              0.27442196,
+                              1,
+                              1
+                            ],
+                            "alphaCutoff" : 0,
+                            "class" : "PBRMaterial",
+                            "doubleSided" : false,
+                            "fresnelTint" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "groupName" : "",
+                            "indirectTextureMode" : "ao",
+                            "isSolid" : true,
+                            "isTransparent" : false,
+                            "isUnlit" : false,
+                            "lightEmission" : 0,
+                            "lightEmissionChannel" : 0,
+                            "lightEmissionInvert" : false,
+                            "lightEmissionScale" : [
+                              1,
+                              1
+                            ],
+                            "lightEmissionUV" : 0,
+                            "metalness" : 0,
+                            "metalnessInvert" : false,
+                            "name" : "",
+                            "refractionFactor" : 0.017,
+                            "roughness" : 0.9,
+                            "roughnessInvert" : false,
+                            "sheenColor" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "sheenIntensity" : 0,
+                            "type" : "pbr",
+                            "visible" : true
+                          },
+                          "name" : "bottom",
+                          "transform" : [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                          ],
+                          "visible" : true
+                        },
+                        {
+                          "group" : "",
+                          "material" : {
+                            "albedo" : [
+                              0.11814344,
+                              0.27442196,
+                              1,
+                              1
+                            ],
+                            "alphaCutoff" : 0,
+                            "class" : "PBRMaterial",
+                            "doubleSided" : false,
+                            "fresnelTint" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "groupName" : "",
+                            "indirectTextureMode" : "ao",
+                            "isSolid" : true,
+                            "isTransparent" : false,
+                            "isUnlit" : false,
+                            "lightEmission" : 0,
+                            "lightEmissionChannel" : 0,
+                            "lightEmissionInvert" : false,
+                            "lightEmissionScale" : [
+                              1,
+                              1
+                            ],
+                            "lightEmissionUV" : 0,
+                            "metalness" : 0,
+                            "metalnessInvert" : false,
+                            "name" : "",
+                            "refractionFactor" : 0.017,
+                            "roughness" : 0.9,
+                            "roughnessInvert" : false,
+                            "sheenColor" : [
+                              1,
+                              1,
+                              1,
+                              1
+                            ],
+                            "sheenIntensity" : 0,
+                            "type" : "pbr",
+                            "visible" : true
+                          },
+                          "name" : "top",
+                          "transform" : [
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                          ],
+                          "visible" : true
+                        }
+                      ],
+                      "transform" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1
+                      ],
+                      "type" : "PrimitiveDrawable",
+                      "width" : 1
+                    },
+                    {
+                      "priority" : 0,
+                      "transformMatrix" : [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        -0.9,
+                        0,
+                        1
+                      ],
+                      "type" : "Transform"
+                    }
+                  ],
+                  "enabled" : true,
+                  "id" : "a85063fd-86c4-442a-aff0-92bdd499608d",
+                  "name" : "Procedural Primitive",
+                  "steady" : false,
+                  "type" : "Node"
+                }
+              ],
+              "components" : [
+                {
+                  "height" : 2,
+                  "kind" : "Box",
+                  "offset" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "priority" : 0,
+                  "radius" : 0.5,
+                  "rotation" : [
+                    0,
+                    0,
+                    0
+                  ],
+                  "size" : [
+                    1,
+                    2,
+                    1
+                  ],
+                  "triggerMask" : "ffffffff",
+                  "type" : "Trigger"
+                },
+                {
+                  "priority" : 0,
+                  "transformMatrix" : [
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    -2.6381445,
+                    1.1915717,
+                    3.7533283,
+                    1
+                  ],
+                  "type" : "Transform"
+                },
+                {
+                  "despawnDelay" : 20,
+                  "initialSpeed" : 10,
+                  "prefab" : "PREFABS/RUBBER_BALL",
+                  "priority" : 0,
+                  "type" : "workshop.BallLauncher"
+                }
+              ],
+              "enabled" : true,
+              "id" : "4b2f8e46-469d-43f4-ad17-dd2680a94818",
+              "name" : "BallLauncher",
+              "steady" : false,
+              "type" : "Node"
             }
           ],
           "components" : [
@@ -1271,6 +1804,11 @@
         {
           "children" : [],
           "components" : [
+            {
+              "despawnDelay" : 5,
+              "priority" : 0,
+              "type" : "workshop.NodeDespawn"
+            },
             {
               "amplitude" : 0.3,
               "angularSpeed" : 45,

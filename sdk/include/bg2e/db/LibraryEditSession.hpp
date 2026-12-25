@@ -20,8 +20,10 @@
 
 #include <bg2e/db/library.hpp>
 
+#include <atomic>
 #include <functional>
 #include <map>
+#include <memory>
 #include <optional>
 #include <span>
 
@@ -33,6 +35,7 @@ namespace bg2e::db {
 
 namespace detail {
 struct SharedImport;
+class PrefabOperation;
 struct OriginalRegistry;
 }
 
@@ -151,6 +154,9 @@ class BG2E_API LibraryEditSession {
     LibraryEditResult removeNodes(const std::vector<lib::NodeHandle>& selection);
 
   private:
+    friend class detail::PrefabOperation;
+
+    void publishSnapshot(std::shared_ptr<const LibrarySnapshot> snapshot);
     LibrarySaveResult persist(bool checkBindings = false);
     LibraryImportPlan planShared(const std::vector<LibraryGeometryUse>& uses, bool prefab) const;
     LibraryEditResult publishShared(const std::optional<lib::NodeHandle>& parent,
@@ -162,7 +168,12 @@ class BG2E_API LibraryEditSession {
     LibraryEditResult commitEdit(lib::Node& target, lib::Node& replacement);
 
     const lib::detail::EditPolicy _policy;
+#if defined(__cpp_lib_atomic_shared_ptr)
+    std::atomic<std::shared_ptr<const LibrarySnapshot>> _snapshot;
+#else
+    // Older libc++ versions only support the free atomic functions for shared_ptr.
     std::shared_ptr<const LibrarySnapshot> _snapshot;
+#endif
     std::shared_ptr<detail::OriginalRegistry> _originals;
     std::filesystem::path _path;
     lib::Library _library;

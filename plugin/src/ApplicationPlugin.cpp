@@ -18,6 +18,9 @@
 
 #include <AxisRotateComponent.hpp>
 #include <LightTrigger.hpp>
+#include <BallLauncher.hpp>
+#include <NodeDespawn.hpp>
+
 #include <bg2e/plugin/Plugin.hpp>
 #include <bg2e/plugin/ComponentRegistrar.hpp>
 #include <bg2e/reflection/Builder.hpp>
@@ -44,6 +47,8 @@ public:
     {
         application::registerAxisRotate(registrar);
         application::registerLightTrigger(registrar);
+        application::registerBallLauncher(registrar);
+        application::registerNodeDespawn(registrar);
     }
 };
 
